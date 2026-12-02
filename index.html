@@ -11,12 +11,24 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .brand-mark.logo-placeholder {
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 2px solid currentColor;
+      border-radius: 50%;
+      background: transparent;
+      flex: 0 0 42px;
+    }
+  </style>
 </head>
 <body>
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
     <div class="container">
-      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
-        <span class="brand-mark"><i class="bi bi-mountains"></i></span>
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Alpine Ascents home">
+        <span class="brand-mark logo-placeholder" aria-hidden="true"></span>
         <span>ALPINE <b>ASCENTS</b><small>GO BEYOND THE SUMMIT</small></span>
       </a>
       <div class="nav-meta d-none d-lg-flex align-items-center ms-auto me-3">
@@ -71,20 +83,20 @@
         </div>
         <div class="row g-4 mt-3">
           <div class="col-lg-6">
-            <div class="feature-photo"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Snow-covered mountain peaks"><div class="photo-caption">THE CALL OF THE HIGH PLACES <span>01 — EXPLORE</span></div></div>
+            <div class="feature-photo"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Snow-covered mountain peaks"></div>
           </div>
           <div class="col-lg-6 d-flex flex-column justify-content-center ps-lg-5">
             <p class="section-kicker">A BRIEF HISTORY</p>
             <h3 class="sub-heading">From exploration<br>to modern alpinism.</h3>
-            <p class="body-copy">People have travelled through mountains for trade, discovery and survival for centuries. Mountaineering developed into a recognised recreational pursuit during the 18th and 19th centuries. The first recorded ascent of Mont Blanc in 1786 is often associated with the beginning of modern mountaineering.</p>
-            <p class="body-copy">Today, climbers use specialised equipment, weather forecasts, route planning and team systems to explore mountains around the world. The spirit remains the same: preparation, perseverance and respect.</p>
+            <p class="body-copy">People have travelled through mountains for trade, discovery and survival for centuries. Mountaineering developed into a recognised recreational pursuit during the nineteenth century.</p>
+            <p class="body-copy">Today, climbers use specialised equipment, weather forecasts, route planning and team systems to explore mountains around the world. The spirit remains the same: preparation, persistence and respect.</p>
             <a class="text-link" href="#techniques">Discover climbing essentials <i class="bi bi-arrow-right"></i></a>
           </div>
         </div>
         <div class="row g-3 mt-5">
-          <div class="col-md-4"><article class="info-card"><span class="card-number">01</span><i class="bi bi-compass"></i><h4>Types & styles</h4><p>Explore trekking, alpine climbing, rock climbing, ice climbing and expedition mountaineering.</p></article></div>
-          <div class="col-md-4"><article class="info-card"><span class="card-number">02</span><i class="bi bi-signpost-split"></i><h4>Techniques</h4><p>Learn route planning, rope systems, navigation, movement skills and safe team practices.</p></article></div>
-          <div class="col-md-4"><article class="info-card"><span class="card-number">03</span><i class="bi bi-house"></i><h4>Sheltering</h4><p>Understand tents, bivouacs, mountain huts and how to choose a protected campsite.</p></article></div>
+          <div class="col-md-4"><article class="info-card"><span class="card-number">01</span><i class="bi bi-compass"></i><h4>Types & styles</h4><p>Explore trekking, alpine climbing, rock climbing and ice climbing.</p></article></div>
+          <div class="col-md-4"><article class="info-card"><span class="card-number">02</span><i class="bi bi-signpost-split"></i><h4>Techniques</h4><p>Learn route planning, rope systems, navigation and teamwork.</p></article></div>
+          <div class="col-md-4"><article class="info-card"><span class="card-number">03</span><i class="bi bi-house"></i><h4>Sheltering</h4><p>Understand tents, bivouacs, mountain huts and safe campsite selection.</p></article></div>
         </div>
       </div>
     </section>
@@ -96,13 +108,13 @@
           <p class="section-description">Good judgement is as important as strength. Build skills progressively and learn from qualified instructors before attempting technical routes.</p>
         </div>
         <div class="row g-4 mt-3">
-          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-map"></i></div><h4>Navigation</h4><p>Read maps, use a compass and understand GPS tools. Always carry a backup navigation method.</p></div></div>
-          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-link-45deg"></i></div><h4>Rope skills</h4><p>Learn knots, belaying and rope management with supervised, hands-on instruction.</p></div></div>
-          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-snow"></i></div><h4>Snow & ice</h4><p>Practise crampon and ice-axe use, and understand avalanche awareness and terrain.</p></div></div>
-          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-cloud-sun"></i></div><h4>Weather sense</h4><p>Check forecasts, recognise changing conditions and turn back when risk increases.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-map"></i></div><h4>Navigation</h4><p>Read maps, use a compass and understand GPS tools.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-link-45deg"></i></div><h4>Rope skills</h4><p>Learn knots, belaying and rope management with trained instruction.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-snow"></i></div><h4>Snow & ice</h4><p>Practise crampon and ice-axe use, and understand avalanche awareness.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><div class="skill-icon"><i class="bi bi-cloud-sun"></i></div><h4>Weather sense</h4><p>Check forecasts and recognise changing conditions in the mountains.</p></div></div>
         </div>
         <div class="shelter-banner mt-5">
-          <div><p class="section-kicker">REST. RECOVER. RESPECT.</p><h3>Choose shelter with care.</h3><p>Look for a safe, stable site away from avalanche paths, falling-rock zones, exposed ridges and water channels. Follow local camping rules and leave no trace.</p></div>
+          <div><p class="section-kicker">REST. RECOVER. RESPECT.</p><h3>Choose shelter with care.</h3><p>Look for a safe, stable site away from avalanche paths, rockfall zones and exposed ridges.</p></div>
           <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Mountain campsite at sunrise">
         </div>
       </div>
@@ -112,14 +124,13 @@
       <div class="container">
         <div class="section-heading">
           <div><p class="section-kicker">HUMAN ACHIEVEMENT</p><h2>Records that<br><em>inspire.</em></h2></div>
-          <p class="section-description">Mountains have challenged generations of climbers. These milestones are part of mountaineering history; records and categories can change over time.</p>
+          <p class="section-description">Mountains have challenged generations of climbers. These milestones are part of mountaineering history.</p>
         </div>
         <div class="row g-3 mt-3">
-          <div class="col-md-4"><div class="record-card"><span class="record-label">HIGHEST MOUNTAIN</span><strong>8,848.86 <small>m</small></strong><h4>Mount Everest</h4><p>Nepal / China border · Highest mountain above sea level.</p></div></div>
-          <div class="col-md-4"><div class="record-card"><span class="record-label">SECOND HIGHEST</span><strong>8,611 <small>m</small></strong><h4>K2</h4><p>Karakoram Range · Known for its demanding climbing conditions.</p></div></div>
-          <div class="col-md-4"><div class="record-card"><span class="record-label">HIGHEST IN THE AMERICAS</span><strong>6,961 <small>m</small></strong><h4>Aconcagua</h4><p>Argentina · The highest peak outside Asia.</p></div></div>
+          <div class="col-md-4"><div class="record-card"><span class="record-label">HIGHEST MOUNTAIN</span><strong>8,848.86 <small>m</small></strong><h4>Mount Everest</h4><p>Nepal / China border</p></div></div>
+          <div class="col-md-4"><div class="record-card"><span class="record-label">SECOND HIGHEST</span><strong>8,611 <small>m</small></strong><h4>K2</h4><p>Karakoram Range</p></div></div>
+          <div class="col-md-4"><div class="record-card"><span class="record-label">HIGHEST IN THE AMERICAS</span><strong>6,961 <small>m</small></strong><h4>Aconcagua</h4><p>Argentina</p></div></div>
         </div>
-        <p class="small-note mt-3">Figures are commonly published elevations; measurements and record classifications may be revised.</p>
       </div>
     </section>
 
@@ -127,16 +138,12 @@
       <div class="container">
         <div class="section-heading light-heading">
           <div><p class="section-kicker">FIND YOUR COMMUNITY</p><h2>Climb better,<br><em>together.</em></h2></div>
-          <p class="section-description">Connect with established mountaineering organisations for training, local knowledge, guided programmes and community events.</p>
+          <p class="section-description">Connect with established mountaineering organisations for training and community events.</p>
         </div>
         <div class="row g-4 mt-3">
-          <div class="col-md-4"><div class="club-card"><span class="club-country">PAKISTAN</span><h4>Alpine Club of Pakistan</h4><p>National organisation supporting mountaineering, climbing and mountain activities in Pakistan.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Alpine+Club+of+Pakistan+Islamabad">View location <i class="bi bi-arrow-up-right"></i></a></div></div>
-          <div class="col-md-4"><div class="club-card"><span class="club-country">UNITED KINGDOM</span><h4>The Alpine Club</h4><p>A historic mountaineering club founded in 1857, bringing together climbers and mountain enthusiasts.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Alpine+Club+London">View location <i class="bi bi-arrow-up-right"></i></a></div></div>
-          <div class="col-md-4"><div class="club-card"><span class="club-country">UNITED STATES</span><h4>American Alpine Club</h4><p>Supports the climbing community through education, conservation, research and member resources.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=American+Alpine+Club+Golden+Colorado">View location <i class="bi bi-arrow-up-right"></i></a></div></div>
-        </div>
-        <div class="success-story mt-5">
-          <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1000&q=85" alt="Climbers walking toward a mountain summit">
-          <div><p class="section-kicker">TEAMWORK MAKES THE SUMMIT</p><h3>Every summit has a story.</h3><p>Successful expeditions are built on teamwork, careful planning, acclimatisation and decisions made together. Celebrate the journey, not just the summit photograph.</p><a class="text-link light-link" href="#guidelines">Read the safety guidelines <i class="bi bi-arrow-right"></i></a></div>
+          <div class="col-md-4"><div class="club-card"><span class="club-country">PAKISTAN</span><h4>Alpine Club of Pakistan</h4><p>National organisation supporting mountaineering and climbing.</p></div></div>
+          <div class="col-md-4"><div class="club-card"><span class="club-country">UNITED KINGDOM</span><h4>The Alpine Club</h4><p>A historic mountaineering club founded in 1857.</p></div></div>
+          <div class="col-md-4"><div class="club-card"><span class="club-country">UNITED STATES</span><h4>American Alpine Club</h4><p>Supports climbers through education and conservation.</p></div></div>
         </div>
       </div>
     </section>
@@ -148,16 +155,11 @@
           <p class="section-description">A glimpse into the landscapes, people and experiences that make mountain exploration unforgettable.</p>
         </div>
         <div class="gallery-grid mt-4">
-          <a class="gallery-item gallery-tall" href="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=90" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Dramatic mountain peaks"><span>THE GREAT PEAKS</span></a>
-          <a class="gallery-item" href="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1600&q=90" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=85" alt="Mountain range beneath blue sky"><span>WILD HORIZONS</span></a>
-          <a class="gallery-item" href="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=90" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Snowy mountain under stars"><span>UNDER THE STARS</span></a>
-          <a class="gallery-item" href="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1600&q=90" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85" alt="Mountain expedition"><span>THE TEAM</span></a>
-          <a class="gallery-item" href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=90" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Mountain campsite"><span>BASECAMP LIFE</span></a>
-        </div>
-        <div class="video-feature mt-4">
-          <div class="video-icon"><i class="bi bi-play-fill"></i></div>
-          <div><p class="section-kicker">WATCH & LEARN</p><h4>See the mountains in motion</h4><p class="mb-0">Explore climbing films and educational videos from the mountaineering community.</p></div>
-          <a href="https://www.youtube.com/results?search_query=mountaineering+documentary" target="_blank" rel="noopener" class="btn btn-outline-dark ms-lg-auto">Explore videos <i class="bi bi-arrow-up-right"></i></a>
+          <a class="gallery-item gallery-tall" href="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape"></a>
+          <a class="gallery-item" href="https://images.unsplash.com/photo-1454496522488-7a8e488e8606" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=85" alt="Snowy mountain"></a>
+          <a class="gallery-item" href="https://images.unsplash.com/photo-1519681393784-d120267933ba" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Mountain night sky"></a>
+          <a class="gallery-item" href="https://images.unsplash.com/photo-1464278533981-50106e6176b1" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85" alt="Climbers on a trail"></a>
+          <a class="gallery-item" href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Mountain campsite"></a>
         </div>
       </div>
     </section>
@@ -166,12 +168,12 @@
       <div class="container">
         <div class="section-heading">
           <div><p class="section-kicker">KEEP LEARNING</p><h2>What's new in<br><em>the mountains.</em></h2></div>
-          <p class="section-description">Stay curious about mountain science, equipment, conservation and responsible climbing practices.</p>
+          <p class="section-description">Stay curious about mountain science, equipment, conservation and responsible climbing.</p>
         </div>
         <div class="row g-4 mt-3">
-          <div class="col-md-4"><article class="update-card"><span>01 / CLIMATE</span><h4>Understanding changing mountain environments</h4><p>Glaciers, snowpack and weather patterns are changing. Reliable local information is essential for safer decisions.</p><a href="https://www.unep.org/explore-topics/climate-action" target="_blank" rel="noopener">Read more <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-4"><article class="update-card"><span>02 / SAFETY</span><h4>Better preparation through technology</h4><p>Satellite communication, digital mapping and forecast tools can support — but never replace — sound judgement.</p><a href="https://www.theuiaa.org/" target="_blank" rel="noopener">Explore resources <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-4"><article class="update-card"><span>03 / CONSERVATION</span><h4>Protecting fragile mountain places</h4><p>Responsible travel, waste reduction and respect for local communities help preserve mountain landscapes.</p><a href="https://www.leave-no-trace.org/" target="_blank" rel="noopener">Learn more <i class="bi bi-arrow-up-right"></i></a></article></div>
+          <div class="col-md-4"><article class="update-card"><span>01 / CLIMATE</span><h4>Changing mountain environments</h4><p>Glaciers and snowpack patterns continue to change.</p></article></div>
+          <div class="col-md-4"><article class="update-card"><span>02 / SAFETY</span><h4>Better preparation through technology</h4><p>Satellite communication and digital mapping support safer planning.</p></article></div>
+          <div class="col-md-4"><article class="update-card"><span>03 / CONSERVATION</span><h4>Protecting fragile mountain places</h4><p>Respect local communities and leave no trace.</p></article></div>
         </div>
       </div>
     </section>
@@ -180,15 +182,14 @@
       <div class="container">
         <div class="section-heading light-heading">
           <div><p class="section-kicker">SAFETY IS THE FIRST SUMMIT</p><h2>Prepare well.<br><em>Return safely.</em></h2></div>
-          <p class="section-description">Mountains involve real hazards. These general reminders are not a substitute for professional training, local advice or route-specific risk assessment.</p>
+          <p class="section-description">Mountain travel involves real hazards. Use professional training and route-specific advice.</p>
         </div>
         <div class="row g-4 mt-3">
-          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-cloud-check"></i><h4>Check conditions</h4><p>Study weather, avalanche reports and route conditions before departure.</p></div></div>
-          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-people"></i><h4>Plan as a team</h4><p>Share your itinerary, set turnaround times and keep the group together.</p></div></div>
-          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-backpack"></i><h4>Pack essentials</h4><p>Carry suitable layers, water, food, navigation, first aid and emergency equipment.</p></div></div>
-          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-heart-pulse"></i><h4>Know your limits</h4><p>Acclimatise gradually, recognise altitude illness and descend when necessary.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-cloud-check"></i><h4>Check conditions</h4><p>Study weather and route reports before departure.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-people"></i><h4>Plan as a team</h4><p>Share your itinerary and set turnaround times.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-backpack"></i><h4>Pack essentials</h4><p>Carry suitable layers, water, food and navigation tools.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="guideline"><i class="bi bi-heart-pulse"></i><h4>Know your limits</h4><p>Acclimatise gradually and descend when necessary.</p></div></div>
         </div>
-        <div class="hazard-note mt-4"><i class="bi bi-exclamation-triangle"></i><div><b>Know the hazards:</b> rockfall, avalanches, crevasses, storms, extreme cold, altitude illness and falls. If conditions become unsafe, turn back and seek qualified help.</div></div>
       </div>
     </section>
   </main>
@@ -196,13 +197,17 @@
   <footer class="site-footer">
     <div class="container">
       <div class="row gy-4 align-items-center">
-        <div class="col-lg-6"><a class="navbar-brand d-inline-flex align-items-center gap-2" href="#home"><span class="brand-mark"><i class="bi bi-mountains"></i></span><span>ALPINE <b>ASCENTS</b><small>GO BEYOND THE SUMMIT</small></span></a><p class="footer-copy mt-3">A learning resource for mountain lovers, aspiring climbers and curious explorers. Respect the mountain. Protect the wild.</p></div>
-        <div class="col-lg-6 text-lg-end"><div class="footer-links"><a href="#about">Explore</a><a href="#clubs">Clubs</a><a href="#gallery">Gallery</a><a href="#guidelines">Safety</a></div><p class="copyright mt-3 mb-0">© <span id="year"></span> Alpine Ascents · Educational eProject</p></div>
+        <div class="col-lg-6">
+          <a class="navbar-brand d-inline-flex align-items-center gap-2" href="#home" aria-label="Alpine Ascents home">
+            <span class="brand-mark logo-placeholder" aria-hidden="true"></span>
+            <span>ALPINE <b>ASCENTS</b></span>
+          </a>
+        </div>
+        <div class="col-lg-6 text-lg-end"><div class="footer-links"><a href="#about">Explore</a><a href="#clubs">Clubs</a><a href="#gallery">Gallery</a><a href="#guidelines">Safety</a></div></div>
       </div>
     </div>
   </footer>
 
-  <div class="ticker-bar"><div class="ticker-label"><i class="bi bi-broadcast"></i> FIELD UPDATE</div><div class="ticker-track"><span id="tickerText">Loading local time and location…</span></div></div>
   <button id="backToTop" class="back-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
